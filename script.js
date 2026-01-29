@@ -17,7 +17,7 @@ function getUniversities() {
   results.innerHTML = "Loading...";
 
   axios
-    .get("http://universities.hipolabs.com/search", {
+    .get("https://universities.hipolabs.com/search", {
       params: {
         name: name,
         country: country || undefined,
